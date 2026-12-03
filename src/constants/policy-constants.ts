@@ -17,7 +17,7 @@ import { deepFreeze } from '@/utils/security';
 export const POLICY_CONSTANTS: PolicyConstants = deepFreeze({
   EXCHANGE_RATE_BEANS_TO_USD: 210, // 210 Beans = 1 USD
   BEANS_PER_USD: 210,              // Direct alias
-  USD_TO_IDR_RATE: 17800,          // Rp 17.800 / USD
+  USD_TO_IDR_RATE: 18300,          // Rp 18.300 / USD
   MIN_VALID_DAYS: 15,              // Minimum valid days for full commission (A.2.a)
   MIN_VALID_HOURS: 40,             // Minimum valid hours for full commission (A.2.a)
   PRORATA_MIN_DAYS: 10,            // Min valid days for prorata (10-14 days, F.b)
@@ -150,16 +150,16 @@ export const PREMIUM_FLAT_TIERS = deepFreeze([]);
  */
 
 export const NEW_HOST_EXTRA_BONUS_TIERS: readonly NewHostExtraBonusPolicy[] = deepFreeze([
-  { minBeans: 400000, maxBeans: 599999, bonusBeans: 120000, bonusIdrEstimate: 10171429, label: "Extra +120,000 Beans (400K–599.9K)" },
-  { minBeans: 300000, maxBeans: 399999, bonusBeans: 95000,  bonusIdrEstimate: 8052381,  label: "Extra +95,000 Beans (300K–399.9K)" },
-  { minBeans: 200000, maxBeans: 299999, bonusBeans: 65000,  bonusIdrEstimate: 5509524,  label: "Extra +65,000 Beans (200K–299.9K)" },
-  { minBeans: 100000, maxBeans: 199999, bonusBeans: 32000,  bonusIdrEstimate: 2711429,  label: "Extra +32,000 Beans (100K–199.9K)" },
-  { minBeans: 70000,  maxBeans: 99999,  bonusBeans: 20000,  bonusIdrEstimate: 1695238,  label: "Extra +20,000 Beans (70K–99.9K)" },
-  { minBeans: 50000,  maxBeans: 69999,  bonusBeans: 15000,  bonusIdrEstimate: 1271429,  label: "Extra +15,000 Beans (50K–69.9K)" },
-  { minBeans: 30000,  maxBeans: 49999,  bonusBeans: 8500,   bonusIdrEstimate: 720952,   label: "Extra +8,500 Beans (30K–49.9K)" },
-  { minBeans: 20000,  maxBeans: 29999,  bonusBeans: 5200,   bonusIdrEstimate: 440762,   label: "Extra +5,200 Beans (20K–29.9K)" },
-  { minBeans: 10000,  maxBeans: 19999,  bonusBeans: 2500,   bonusIdrEstimate: 211905,   label: "Extra +2,500 Beans (10K–19.9K)" },
-  { minBeans: 5000,   maxBeans: 9999,   bonusBeans: 1000,   bonusIdrEstimate: 84762,    label: "Extra +1,000 Beans (5K–9.9K)" },
+  { minBeans: 400000, maxBeans: 599999, bonusBeans: 120000, bonusIdrEstimate: 10457143, label: "Extra +120,000 Beans (400K–599.9K)" },
+  { minBeans: 300000, maxBeans: 399999, bonusBeans: 95000,  bonusIdrEstimate: 8278571,  label: "Extra +95,000 Beans (300K–399.9K)" },
+  { minBeans: 200000, maxBeans: 299999, bonusBeans: 65000,  bonusIdrEstimate: 5664286,  label: "Extra +65,000 Beans (200K–299.9K)" },
+  { minBeans: 100000, maxBeans: 199999, bonusBeans: 32000,  bonusIdrEstimate: 2788571,  label: "Extra +32,000 Beans (100K–199.9K)" },
+  { minBeans: 70000,  maxBeans: 99999,  bonusBeans: 20000,  bonusIdrEstimate: 1742857,  label: "Extra +20,000 Beans (70K–99.9K)" },
+  { minBeans: 50000,  maxBeans: 69999,  bonusBeans: 15000,  bonusIdrEstimate: 1307143,  label: "Extra +15,000 Beans (50K–69.9K)" },
+  { minBeans: 30000,  maxBeans: 49999,  bonusBeans: 8500,   bonusIdrEstimate: 740714,   label: "Extra +8,500 Beans (30K–49.9K)" },
+  { minBeans: 20000,  maxBeans: 29999,  bonusBeans: 5200,   bonusIdrEstimate: 453143,   label: "Extra +5,200 Beans (20K–29.9K)" },
+  { minBeans: 10000,  maxBeans: 19999,  bonusBeans: 2500,   bonusIdrEstimate: 217857,   label: "Extra +2,500 Beans (10K–19.9K)" },
+  { minBeans: 5000,   maxBeans: 9999,   bonusBeans: 1000,   bonusIdrEstimate: 87143,    label: "Extra +1,000 Beans (5K–9.9K)" },
 ]);
 
 /**

@@ -263,7 +263,7 @@ export function calculateDurationBonus(
  * Total Beans = Pencapaian Dasar + Bonus Host Beans + Extra Bonus New Host + Duration Bonus
 
  * Estimasi Nilai USD = Total Beans ÷ 210
- * Estimasi Nilai IDR = (Total Beans ÷ 210) × Rp 17.800
+ * Estimasi Nilai IDR = (Total Beans ÷ 210) × Rp 18.300
  */
 export function calculateEstimatedIncome(
   status: HostStatus,

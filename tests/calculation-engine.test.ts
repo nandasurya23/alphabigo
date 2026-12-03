@@ -14,7 +14,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0); // < 5K
     expect(res.durationBonus).toBe(0); // < 20h/70j
     expect(res.totalBeans).toBe(4350);
-    expect(res.idrValue).toBe(368714);
+    expect(res.idrValue).toBe(379071);
   });
 
   it('KASUS 1b (Old Host): 3.000 Beans, 12 Hari & 35 Jam (Gugur)', () => {
@@ -24,7 +24,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0);
     expect(res.durationBonus).toBe(0);
     expect(res.totalBeans).toBe(3000);
-    expect(res.idrValue).toBe(254286);
+    expect(res.idrValue).toBe(261429);
   });
 
   it('KASUS 2 (New Host): 50.000 Beans, 12 Hari & 35 Jam', () => {
@@ -34,7 +34,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(15000); // Tier 50K-69.9K
     expect(res.durationBonus).toBe(0); // Syarat 20h/70j belum terpenuhi
     expect(res.totalBeans).toBe(89000);
-    expect(res.idrValue).toBe(7543810);
+    expect(res.idrValue).toBe(7755714);
   });
 
   it('KASUS 2b (Old Host): 50.000 Beans, 12 Hari & 35 Jam (Gugur)', () => {
@@ -44,7 +44,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0);
     expect(res.durationBonus).toBe(0);
     expect(res.totalBeans).toBe(50000);
-    expect(res.idrValue).toBe(4238095);
+    expect(res.idrValue).toBe(4357143);
   });
 
   it('KASUS 3 (New Host): 50.000 Beans, 15 Hari & 40 Jam', () => {
@@ -54,7 +54,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(15000);
     expect(res.durationBonus).toBe(0); // Belum 20 Hari & 70 Jam
     expect(res.totalBeans).toBe(89000);
-    expect(res.idrValue).toBe(7543810);
+    expect(res.idrValue).toBe(7755714);
   });
 
   it('KASUS 3b (Old Host): 50.000 Beans, 15 Hari & 40 Jam', () => {
@@ -64,7 +64,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0);
     expect(res.durationBonus).toBe(0); // Belum 20 Hari & 70 Jam
     expect(res.totalBeans).toBe(74000);
-    expect(res.idrValue).toBe(6272381);
+    expect(res.idrValue).toBe(6448571);
   });
 
   it('KASUS 4 (New Host): 50.000 Beans, 20 Hari & 75 Jam (Mendapatkan Tier 30K-69.9K)', () => {
@@ -74,7 +74,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(15000);
     expect(res.durationBonus).toBe(2300); // Aturan baru: New Host berhak atas tier Beans yang dicapai (2.300)
     expect(res.totalBeans).toBe(91300);
-    expect(res.idrValue).toBe(7738762);
+    expect(res.idrValue).toBe(7956143);
   });
 
   it('KASUS 4b (Old Host): 50.000 Beans, 20 Hari & 75 Jam', () => {
@@ -84,7 +84,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0);
     expect(res.durationBonus).toBe(2300); // Old Host Tier 30K-69.9K (20h/70j)
     expect(res.totalBeans).toBe(76300);
-    expect(res.idrValue).toBe(6467333);
+    expect(res.idrValue).toBe(6649000);
   });
 
   it('KASUS 5 (New Host): 200.000 Beans, 31 Hari & 115 Jam (Mendapatkan Tier >=200K)', () => {
@@ -94,7 +94,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(65000); // Tier 200K-299.9K
     expect(res.durationBonus).toBe(30000); // Aturan baru: New Host berhak hingga 30.000 Beans
     expect(res.totalBeans).toBe(399000);
-    expect(res.idrValue).toBe(33820000);
+    expect(res.idrValue).toBe(34770000);
   });
 
   it('KASUS 5b (Old Host): 200.000 Beans, 31 Hari & 115 Jam', () => {
@@ -104,7 +104,7 @@ describe('BIGO Calculation Engine - Skenario Resmi Pemilik (Policy Oktober 2026)
     expect(res.newHostExtraBonus).toBe(0);
     expect(res.durationBonus).toBe(30000); // Old Host Tier >=200K Column 3
     expect(res.totalBeans).toBe(334000);
-    expect(res.idrValue).toBe(28310476);
+    expect(res.idrValue).toBe(29105714);
   });
 });
 

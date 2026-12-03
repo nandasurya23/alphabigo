@@ -79,7 +79,7 @@ export const NotePentingCard: React.FC = React.memo(() => {
             Konversi BIGO adalah <strong>210 Beans = 1 USD</strong>.
           </li>
           <li>
-            Acuan perhitungan pada Calculator menggunakan kurs <strong>Rp17.800/USD</strong>.
+            Acuan perhitungan pada Calculator menggunakan kurs <strong>Rp18.300/USD</strong>.
           </li>
           <li>
             Kurs dapat berubah mengikuti kurs BIGO atau nilai tukar USD/IDR.

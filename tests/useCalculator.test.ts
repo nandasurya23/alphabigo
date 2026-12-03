@@ -42,7 +42,7 @@ describe('useCalculator Hook - Initial Zero/Unselected & Deferred Calculation', 
     expect(result.current.result.hostBonus).toBe(65650);
     expect(result.current.result.durationBonus).toBe(0);
     expect(result.current.result.totalBeans).toBe(195650);
-    expect(result.current.result.idrValue).toBe(16583667);
+    expect(result.current.result.idrValue).toBe(17049500);
   });
 
   it('TC-UI-04: Mengubah input membutuhkan eksekusi calculate() untuk memperbarui hasil estimasi', () => {

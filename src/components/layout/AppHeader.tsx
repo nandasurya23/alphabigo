@@ -60,7 +60,7 @@ export const AppHeader: React.FC = React.memo(() => {
           </div>
           <div className="capsule-divider"></div>
           <div className="status-chip fx-chip">
-            <span className="fx-metric">Rp 17.800 <span className="rate-eq">/</span> $</span>
+            <span className="fx-metric">Rp 18.300 <span className="rate-eq">/</span> $</span>
           </div>
         </div>
       </div>
