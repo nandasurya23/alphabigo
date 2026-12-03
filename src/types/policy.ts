@@ -55,7 +55,7 @@ export interface ExtraAgencyBonusPolicy {
 export interface PolicyConstants {
   readonly EXCHANGE_RATE_BEANS_TO_USD: 210;
   readonly BEANS_PER_USD: 210;
-  readonly USD_TO_IDR_RATE: 17800;
+  readonly USD_TO_IDR_RATE: 18300;
   readonly NEW_HOST_BONUS_CAP?: number;
   readonly MIN_VALID_DAYS: 15;
   readonly MIN_VALID_HOURS: 40;

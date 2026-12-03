@@ -20,7 +20,7 @@ export const AppFooter: React.FC = React.memo(() => {
             <span className="footer-dot-sep">•</span>
             <span className="footer-tag">210 Beans = $1</span>
             <span className="footer-dot-sep">•</span>
-            <span className="footer-tag">Rp 17.800 / $</span>
+            <span className="footer-tag">Rp 18.300 / $</span>
             <button
               type="button"
               id="scroll-to-top-btn"
